@@ -1,5 +1,3 @@
-# Rainsensor
-
 The rainsensor on the **Parkside PMRA 20-Li A1** consisist of 2 screws on the rear of the robot.
 The screws are mounted close together.
 The first screw is tied to (electrical) ground; the negative pole of the battery.
